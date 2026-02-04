@@ -1,0 +1,32 @@
+# ---- Node / Vite ----
+node_modules/
+dist/
+.vite/
+
+# ---- Logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Env files ----
+.env
+.env.local
+.env.*.local
+
+# ---- Local tooling / archives ----
+geojson-leaflet-site.zip
+gpx-converters.zip
+
+# ---- Optional: raw GPX inputs (if you don't want them tracked) ----
+# Uncomment if GPX is only intermediate data
+# public/gpx/
