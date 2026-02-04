@@ -1,0 +1,6 @@
+{
+  "tracks": [
+    {"id":"sample","title":"Sample Track","file":"sample.geojson"},
+    {"id":"myrun","title":"Beaudry Glendale Loop 9","file":"myrun.geojson"}
+  ]
+}
